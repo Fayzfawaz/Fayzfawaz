@@ -1,16 +1,47 @@
-## Hi there 👋
+ <div align="center">
 
-<!--
-**Fayzfawaz/Fayzfawaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fayez Fawaz
 
-Here are some ideas to get you started:
+Frontend Developer | Cybersecurity Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://img.shields.io/badge/Frontend-Developer-3178C6?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cybersecurity-Student-00A86B?style=flat-square&logo=kalilinux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web-Penetration_Testing-8A2BE2?style=flat-square&logo=owasp&logoColor=white"/>
+</div>
+
+⸻
+
+About Me
+
+I’m a Frontend Developer and Cybersecurity Student interested in web application security and penetration testing.
+
+My Skills
+
+Frontend Development
+
+* HTML
+* CSS
+
+Cybersecurity
+
+* Web Application Penetration Testing
+
+Tools & Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,linux,kali,git,github"/>
+</p>
+
+GitHub
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Fayezfawaz&show_icons=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=0D9488&text_color=64748B"/>
+</div>
+
+⸻
+
+<div align="center">
+
+Always learning. Always building.
+
+</div>
